@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Preliminaries
+
+Preliminaries are the costs of running a construction project that do not belong to a single piece of permanent work. They cover the site office, hoarding, scaffolding, temporary power and water, site staff, plant, insurance, and safety measures. In the bill of quantities they sit in their own section, priced as lump sums or as items with a quantity, so the client can see what it costs to run the site.
+
+Preliminaries are easy to underprice and hard to recover later. A site office, for example, is needed from the first day to the last, and its cost grows with the length of the project. If the project runs late, the preliminaries keep running too, which is why an extension of time claim often includes the extra preliminaries for the extended period.
+
+When pricing preliminaries, the tenderer should work from a programme, not a guess. The programme says how long the site will be open, how many staff are needed, and what plant is on site in each month. The quantities and prices then follow from that plan. A preliminaries section priced from the programme is easy to defend; one priced as a round percentage of the job is not.

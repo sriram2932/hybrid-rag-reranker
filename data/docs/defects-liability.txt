@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Defects liability period
+
+The defects liability period is the time after practical completion when the contractor must return to fix defects that show up. It is often 12 months, but the contract may state a different period. During this time the client, or the consultant, lists the defects and tells the contractor to fix them within a reasonable time.
+
+Not every problem in the period is a defect the contractor must fix. A defect is work that does not meet the contract, such as a cracked tile, a leaking joint, or paint peeling because the surface was not prepared. Damage caused by the client, or wear from normal use, is not the contractor's defect, and the contract should say so plainly to avoid arguments.
+
+At the end of the period, the consultant inspects the work, confirms the listed defects have been fixed, and issues a certificate of making good defects. That certificate starts the release of the second half of the retention money. The defects list should be kept short and specific, with a location and a photo for each item, so the contractor knows exactly what to fix and the client can check each item off when it is done.

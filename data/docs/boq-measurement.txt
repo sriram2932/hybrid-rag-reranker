@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+BOQ measurement
+
+A bill of quantities, or BOQ, is a priced list of the work in a construction project. Each item in the BOQ has a description, a unit, and a quantity. The quantity surveyor measures the quantities from the drawings and the specification, following a standard method of measurement so that every tenderer prices the same scope of work.
+
+Good measurement starts with the drawings. The surveyor reads the drawings, checks the dimensions, and works out quantities item by item, usually in a taking off sheet or a measurement software. Each item is described clearly enough that a tenderer can tell what is included: the material, the size, the location, and any work that comes with it, such as formwork for concrete or excavation for a foundation.
+
+The BOQ is the basis of the contract price and the basis for valuing progress claims and variations. If an item is measured wrong, the error follows the project from tender to final account, so the quantities should be checked twice, once by the person who measured them and once by a second person. A short note on how a tricky item was measured is worth keeping, because the same question will come up again at valuation time.

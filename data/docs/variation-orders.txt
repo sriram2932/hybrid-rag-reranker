@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Variation orders
+
+A variation order is a written instruction to change the work in the contract. It can add work, leave work out, or change the quality or the specification of work already priced. No variation is valid unless it is instructed in writing by the person the contract names, usually the architect, the engineer, or the superintendent. A verbal instruction on site should be confirmed in writing as soon as possible, or it may not be paid.
+
+When a variation is instructed, the quantity surveyor measures the extra work or the omitted work and values it. Work of a similar character to work already in the bill of quantities is usually valued at the bill rates. Work that is different in character is valued at a fair rate agreed between the parties, often built up from labour, plant, materials, and a margin for overheads and profit.
+
+Variations should be valued promptly, not left to the final account. If they pile up, the final account becomes a long argument about work done months earlier, when memories and site records are thin. A running list of variations, each with its status, its value, and the instruction that authorised it, keeps the final account short and the payment cycle honest.

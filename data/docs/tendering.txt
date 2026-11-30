@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Tendering
+
+Tendering is how a client asks contractors to price a project and picks one to build it. The client, or the consultant acting for the client, sends out a tender package, usually the drawings, the specification, the bill of quantities, and the contract conditions. The contractors study the package, visit the site, ask questions, and submit a priced tender by a fixed date.
+
+A fair tender needs a clear package. If the drawings and the bill of quantities do not match, each tenderer will guess differently, and the prices cannot be compared. The tender period should give enough time for the work involved: a small job may need two weeks, a large job may need six. Questions from tenderers should be answered in writing to all tenderers, so everyone prices the same thing.
+
+When the tenders come in, the quantity surveyor compares them item by item, checks the arithmetic, and looks for prices that are far out of line. A price that is much lower than the others is a warning, not a bargain, because it may mean the tenderer missed part of the scope. The lowest price is not always the best choice. The client should also weigh the tenderer's experience, programme, and track record before awarding the contract.

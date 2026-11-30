@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Site safety
+
+Site safety starts before work starts. The site team should walk the site, list the hazards, and write a method statement and a risk assessment for each task. A hazard is anything that can cause harm, such as working at height, moving plant, deep excavation, or live electrical services. The risk assessment says how likely the harm is, how bad it would be, and what control will be put in place.
+
+Common controls are simple and visible. Edge protection and safety nets for work at height, barriers around excavations, a banksman for reversing vehicles, and lockout procedures for electrical work. Personal protective equipment, such as a helmet, safety boots, gloves, and a harness where needed, is the last line of defence, not the first. If a task can be done in a safer way, that safer way should be chosen before reaching for protective equipment.
+
+Every worker on site should be inducted before they start, so they know the site rules, the emergency routes, and where the first aid point is. Near misses should be reported and talked about, because a near miss is a free warning. A site that hides near misses will eventually get the accident the near miss was warning about.

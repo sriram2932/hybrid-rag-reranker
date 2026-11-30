@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Progress claims
+
+A progress claim is how a contractor asks to be paid for work done so far on a project. The contractor measures the work completed in the period, prices it using the rates in the bill of quantities, and submits the claim to the consultant or the client. The consultant checks the measured quantities against the work actually done on site, then certifies the amount due.
+
+A good claim is clear about what is included. It lists each item, the quantity claimed to date, the quantity claimed before, and the quantity claimed this month. It also shows the value of materials delivered to site but not yet installed, if the contract allows that. Variations approved in the period are listed separately from the original contract work, so the client can see what is new and what was always in the price.
+
+Claims are usually submitted once a month. The contract states the date the claim is due, how many days the consultant has to certify it, and how many days after certification the client must pay. Missing the submission date can push payment into the next cycle, so keeping the claim on schedule matters as much as getting the quantities right.

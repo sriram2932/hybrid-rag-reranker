@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Retention
+
+Retention is money the client holds back from each progress payment as security that the contractor will finish the work and fix defects. A common rate is 5 percent of the value of work done, up to a stated limit in the contract, often 5 percent of the contract sum. The held amount is not a penalty. It is security, and it is released on the terms the contract sets out.
+
+Half of the retention is usually released when the project reaches practical completion. The rest is released at the end of the defects liability period, once the defects found in that period have been fixed. If the contractor does not fix a defect, the client can use the retention to pay someone else to fix it, but the contract will set out the steps the client must follow first, such as giving written notice and a reasonable time to fix the defect.
+
+Retention affects cash flow, so a contractor should track it on every claim. The claim should show the retention deducted this month, the retention deducted to date, and the balance still held. A subcontractor has the same arrangement with the main contractor, so retention is held at each level of the supply chain.
