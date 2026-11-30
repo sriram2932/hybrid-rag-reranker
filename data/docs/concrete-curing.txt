@@ -1,0 +1,9 @@
+Sample document. Written by me for this demo. Not from a real project or a real client.
+
+Concrete curing
+
+Curing is keeping fresh concrete moist and at a suitable temperature while it gains strength. Concrete does not dry to get strong. It hardens through hydration, a chemical reaction between cement and water, and that reaction needs water to keep going. If the surface dries out too early, hydration stops near the surface, the concrete stays weak and dusty there, and cracks can appear.
+
+Common curing methods are ponding water on flat slabs, covering the concrete with wet hessian or a plastic sheet, and spraying a curing compound that seals moisture in. The method chosen depends on the element, the weather, and what finish is needed. In hot and windy conditions, curing should start as soon as the surface can take it without damage, because a slab can lose surface moisture within an hour.
+
+The curing period is usually at least 7 days for ordinary concrete, and longer where the specification asks for it, for example where durability matters or where a high grade of concrete is used. The site record should note when each pour was cast, when curing started, and which method was used, so the engineer can check that the work matches the specification.
